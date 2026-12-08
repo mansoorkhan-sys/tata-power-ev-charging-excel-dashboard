@@ -45,10 +45,7 @@ Evaluates project-level profitability and ranks districts for future charger dep
 ---
 
 Key Insights & Recommendations
-* **Peak Demand & Capacity:** *(Add your top finding on peak charging hours and overall session/kWh growth)*
-* **Utilization Bottlenecks:** *(Highlight which districts/stations have the highest sessions-per-plug ratio and need immediate expansion)*
-* **High-Value Customer Segments:** *(Note the top-contributing income tier and EV model/battery capacity group)*
-* **Priority Expansion Markets:** *(Summarize the Tier-1 priority districts with the strongest 5-year ROI and widest demand-supply gap)*
+Download `tata_insights.pptx` from this repository
 
 How to Use This File
 1. Download `Tata_Power_EV_Charging_Dashboard.xlsx` from this repository.
